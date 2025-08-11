@@ -1,4 +1,4 @@
-<h1 align="align">𝚔𝚒𝚗𝚍𝚊𝚅𝚒𝚖</h1>
+<h1 align="center">𝚔𝚒𝚗𝚍𝚊𝚅𝚒𝚖 𝘔𝘢𝘤 𝖮𝖲 💻 𝘯𝘢𝘵𝘪𝘷𝘦 𝙖𝙥𝙥</h1>
 
 > [`𝚔𝚒𝚗𝚍𝚊𝚅𝚒𝚖`](https://kindavim.app) leverages the 𝘔𝘢𝘤 𝖮𝖲 💻 Accessibility 𝙰𝙿𝙸 to act like a screen reader. And because with great power comes great responsibility, so it brings you 𝚅𝚒𝚖 moves pretty much everywhere that native 𝘔𝘢𝘤 apps implement this Accessibility layer…
 * Furthermore, even if an app doesn’t implement 𝘔𝘢𝘤 Accessibility, all is not lost… 𝚔𝚒𝚗𝚍𝚊𝚅𝚒𝚖 will impersonate 𝚅𝚒𝚖 by remapping key‑presses. This may not be as accurate as the Accessibility layer, but in most cases it gets the job done.
