@@ -1,4 +1,4 @@
-<h1 align="center">𝚅𝚒𝚖𝚒𝚞𝚖</h1>
+<h1 align="center">𝚅𝚒𝚖𝚒𝚞𝚖 browser‑extension</h1>
 
 > [𝚅𝚒𝚖𝚒𝚞𝚖](https://vimium.github.io) is a browser‑extension which provides keyboard‑shortcuts for navigation＆control in the spirit of the 𝚅𝚒𝚖 text‑editor…
 * Navigate the web without touching the mouse.
@@ -100,7 +100,7 @@ Additional advanced browsing commands:
 > 𝚅𝚒𝚖𝚒𝚞𝚖 supports command repetition so, for example, hitting `5t` will open 5 tabs in rapid succession. `<Esc>` (or `<c-[>`) will clear any partial commands in the queue and will also exit insert or find modes.
 * There are additional commands which aren't included in this summary list; refer to the help dialog (type `?`) for a more complete list.
 ---
-### Custom Key Mappings:
+### Custom Key Mappings
 You may remap or unmap any of the default key bindings in the "Custom key mappings" on the options
 page.
 
@@ -135,12 +135,10 @@ The following special keys are available for mapping:
 
 Shifts are automatically detected so, for example, `<c-&>` corresponds to `ctrl+shift+7` on an English keyboard.
 
-### More documentation:
+### More documentation
 * [FAQ](https://github.com/philc/vimium/wiki/FAQ)
 * [Command listings](https://vimium.github.io/commands/)
 * [𝚅𝚒𝚖𝚒𝚞𝚖’s GitHub wiki](https://github.com/philc/vimium/wiki): documents the more advanced features.
-
-
 ---
-### Release Notes:
+### Release Notes
 See the 𝚅𝚒𝚖𝚒𝚞𝚖 [CHANGELOG](https://github.com/philc/vimium/blob/master/CHANGELOG.md) for the major changes included in each of its releases.
