@@ -1,4 +1,4 @@
-<h1 align="center">𝚗𝚘𝚛𝚖𝚒𝚎‑𝙽𝚎𝚘𝚅𝚒𝚖</h1>
+<h1 align="center">What is 𝚗𝚘𝚛𝚖𝚒𝚎‑𝙽𝚎𝚘𝚅𝚒𝚖❔</h1>
 
 * [`GitLab` repository](https://gitlab.com/theblackdon/normie-nvim)
 * [`YouTube` video explanation＆walkthrough by its creator](https://www.youtube.com/watch?v=G89oddoYZl4)
